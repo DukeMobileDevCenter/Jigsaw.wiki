@@ -23,3 +23,5 @@ $ firebase deploy --only functions
 ---
 
 More to add here
+
+https://firebase.google.com/docs/ios/setup

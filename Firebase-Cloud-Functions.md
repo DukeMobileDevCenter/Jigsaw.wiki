@@ -25,3 +25,4 @@ $ firebase deploy --only functions
 More to add here
 
 https://firebase.google.com/docs/ios/setup
+https://console.firebase.google.com/u/1/project/jigsaw-25200/settings/general/ios:edu.duke.mobilecenter.Jigsaw
